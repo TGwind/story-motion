@@ -1,0 +1,54 @@
+{
+  "title": "一枚铜钱",
+  "ratio": "16:9",
+  "fps": 30,
+  "bpm": 90,
+  "coverTime": 1.1,
+  "accent": "#ffcf79",
+  "audio": {
+    "music": "reference",
+    "fx": false
+  },
+  "hookB": {
+    "caption": "要装满一间屋，你买什么？",
+    "focus": "买什么",
+    "heading": "只能花一文钱"
+  },
+  "shots": [
+    {
+      "beats": 4,
+      "visual": "coin",
+      "heading": "一文钱，装满一间屋？",
+      "kicker": "寓言",
+      "caption": "只能买一样，你选什么？",
+      "focus": "一样"
+    },
+    {
+      "beats": 4,
+      "visual": "brothers",
+      "caption": "哥哥买来一捆稻草。",
+      "focus": "稻草"
+    },
+    {
+      "beats": 2,
+      "visual": "straw",
+      "heading": "还差这么多",
+      "caption": "只铺了一个墙角。",
+      "focus": "墙角"
+    },
+    {
+      "beats": 2,
+      "visual": "wick",
+      "heading": "弟弟买了根蜡烛",
+      "caption": "他擦亮火石。",
+      "focus": "火石"
+    },
+    {
+      "beats": 4,
+      "visual": "reveal",
+      "caption": "光，装满了整间屋子。",
+      "focus": "光",
+      "heading": ""
+    }
+  ]
+}

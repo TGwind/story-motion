@@ -1,0 +1,6 @@
+VERSION 1
+0a9d033a-fd06-5409-bd3d-ec8d4de58261:Story Motion/标准件:Story Motion-标准件
+7bc16cf4-665f-5a9b-aa9b-fb9bf06bccf5:Story Motion/机械传动:Story Motion-机械传动
+093fd8e4-10f8-5f84-b9bb-7d32dd6c7a97:Story Motion/器物:Story Motion-器物
+7b627615-feb9-5b36-b0a2-51d2d205cb3c:Story Motion/材质:Story Motion-材质
+507342b7-f6a7-5852-9223-5d665f4c9810:Story Motion/灯光:Story Motion-灯光

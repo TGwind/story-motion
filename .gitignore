@@ -1,0 +1,25 @@
+# Local source media, generated work and secrets
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.m4a
+*.aac
+*.mp3
+*.wav
+*.flac
+*.mp4
+*.mov
+*.blend[0-9]*
+*.blend@
+/renders/
+/work/
+/projects/
+/out/
+/dist/
+/build/
+.pytest_cache/

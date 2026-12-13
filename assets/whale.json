@@ -1,0 +1,71 @@
+{
+  "title": "鲸落，深海里的第二场盛宴",
+  "ratio": "16:9",
+  "fps": 60,
+  "genre": "科普",
+  "coverTime": 1.2,
+  "accent": "#ffcf85",
+  "audio": {
+    "music": "auto",
+    "fx": false
+  },
+  "hookB": {
+    "heading": "这顿饭，能吃几十年？",
+    "caption": "秘密藏在一头鲸的骨头里。",
+    "focus": "骨头"
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/whale-fall.html",
+      "supports": "鲸骨能支撑群落数年至数十年"
+    },
+    {
+      "url": "https://www.montereybayaquarium.org/about-us/stories/whale-remains-build-ecosystems",
+      "supports": "盲鳗、骨脂分解和依靠硫化物的微生物"
+    }
+  ],
+  "shots": [
+    {
+      "beats": 4,
+      "visual": "fall",
+      "heading": "一头鲸，能养活谁？",
+      "caption": "一头鲸死后，沉入了深海。",
+      "focus": "深海"
+    },
+    {
+      "beats": 4,
+      "visual": "feast",
+      "heading": "第一批食客",
+      "caption": "盲鳗闻着气味来吃肉。",
+      "focus": "盲鳗"
+    },
+    {
+      "beats": 4,
+      "visual": "bone",
+      "heading": "只剩骨头了。",
+      "caption": "这顿饭，该结束了吧？",
+      "focus": "结束"
+    },
+    {
+      "beats": 4,
+      "visual": "lipid",
+      "heading": "骨头里还藏着油脂",
+      "caption": "微生物分解油脂，释放硫化物。",
+      "focus": "硫化物"
+    },
+    {
+      "beats": 4,
+      "visual": "micro",
+      "heading": "没有阳光，也能造食物",
+      "caption": "有些细菌利用硫化物，合成有机物。",
+      "focus": "有机物"
+    },
+    {
+      "beats": 6,
+      "visual": "reef",
+      "heading": "鲸落",
+      "caption": "鲸骨能供养海底群落数年，甚至数十年。",
+      "focus": "数十年"
+    }
+  ]
+}

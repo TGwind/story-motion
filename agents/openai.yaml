@@ -1,0 +1,4 @@
+interface:
+  display_name: "故事动画工坊"
+  short_description: "复用 Blender 组件、材质和灯光，制作静帧、3D 动画与音乐卡点短视频"
+  default_prompt: "用 $story-motion 把我的选题做成 2–5 分钟的视频，先比较两个开场，根据题材选择 3D 或混剪，科普冷知识用舒缓曲，人物历史传奇用燃曲，完成卡点和成片验收。"

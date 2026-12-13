@@ -1,0 +1,162 @@
+{
+  "title": "一盘山水",
+  "ratio": "4:3",
+  "fps": 30,
+  "bpm": 90,
+  "style": "atelier",
+  "seal": "木作",
+  "drive": 0.4,
+  "accent": "#f4d292",
+  "coverTime": 9.85,
+  "audio": {
+    "music": "reference",
+    "fx": false
+  },
+  "hookB": {
+    "heading": "山有多远",
+    "caption": "相隔几毫米，就能看见远山吗？",
+    "focus": "几毫米"
+  },
+  "shots": [
+    {
+      "visual": "sequence",
+      "folder": "plates",
+      "heading": "一盘山水",
+      "caption": "一只木盘，能藏下几重山？",
+      "focus": "木盘",
+      "chapter": "序",
+      "beats": 3,
+      "steady": true
+    },
+    {
+      "visual": "sequence",
+      "folder": "plates",
+      "heading": "日出",
+      "caption": "一轮红日，落进木纹里。",
+      "focus": "红日",
+      "chapter": "天色",
+      "beats": 3,
+      "steady": true
+    },
+    {
+      "visual": "sequence",
+      "folder": "plates",
+      "heading": "山叠山",
+      "caption": "三重山，越近，颜色越深。",
+      "focus": "三重山",
+      "chapter": "层次",
+      "beats": 3,
+      "steady": true
+    },
+    {
+      "visual": "sequence",
+      "folder": "plates",
+      "heading": "江上行",
+      "caption": "两岸一合，留出一条水路。",
+      "focus": "水路",
+      "chapter": "留白",
+      "beats": 3,
+      "steady": true
+    },
+    {
+      "visual": "sequence",
+      "folder": "plates",
+      "heading": "山水入木",
+      "caption": "归舟一动，山便远了。",
+      "focus": "归舟",
+      "chapter": "归舟",
+      "beats": 4,
+      "steady": true
+    }
+  ],
+  "events": [
+    {
+      "id": "disc",
+      "beat": 3.5,
+      "material": "wood",
+      "weight": 0.96,
+      "pan": 0,
+      "gain": 1.28
+    },
+    {
+      "id": "sun",
+      "beat": 4,
+      "material": "brass",
+      "weight": 0.41,
+      "pan": 0.5,
+      "gain": 1.32
+    },
+    {
+      "id": "wisps",
+      "beat": 5,
+      "material": "paper",
+      "weight": 0.45,
+      "pan": -0.25,
+      "gain": 0.61
+    },
+    {
+      "id": "ridge1",
+      "beat": 6,
+      "material": "wood",
+      "weight": 0.42,
+      "pan": -0.38,
+      "gain": 1.28
+    },
+    {
+      "id": "ridge2",
+      "beat": 7,
+      "material": "wood",
+      "weight": 0.61,
+      "pan": 0.45,
+      "gain": 1.28
+    },
+    {
+      "id": "ridge3",
+      "beat": 8,
+      "material": "wood",
+      "weight": 0.79,
+      "pan": -0.22,
+      "gain": 1.28
+    },
+    {
+      "id": "stream",
+      "beat": 9,
+      "material": "glass",
+      "weight": 0.48,
+      "pan": 0.1,
+      "gain": 1.22
+    },
+    {
+      "id": "bank",
+      "beat": 10,
+      "material": "wood",
+      "weight": 0.64,
+      "pan": 0.45,
+      "gain": 1.28
+    },
+    {
+      "id": "pine",
+      "beat": 11,
+      "material": "wood",
+      "weight": 0.75,
+      "pan": -0.48,
+      "gain": 1.28
+    },
+    {
+      "id": "sail",
+      "beat": 12,
+      "material": "wood",
+      "weight": 0.52,
+      "pan": 0.28,
+      "gain": 1.28
+    },
+    {
+      "id": "ring",
+      "beat": 13,
+      "material": "brass",
+      "weight": 0.83,
+      "pan": 0,
+      "gain": 1.32
+    }
+  ]
+}
